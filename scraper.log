@@ -1,0 +1,98 @@
+08:36:48  INFO      
+==================================================
+08:36:48  INFO      Starting scraper: emploi_cm
+08:36:48  INFO      ==================================================
+08:36:48  INFO      [emploi_cm] Scraping page 1 → https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=1
+08:36:55  INFO      [emploi_cm] No listings on page 1 — stopping.
+08:36:55  INFO      [emploi_cm] Total scraped: 0
+08:36:55  INFO      [emploi_cm] Scraped 0 | New in DB: 0
+08:51:51  INFO      
+==================================================
+08:51:51  INFO      Starting scraper: emploi_cm
+08:51:51  INFO      ==================================================
+08:51:51  INFO      [emploi_cm] Warming up session on homepage...
+08:51:57  INFO      [emploi_cm] Scraping page 1 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique
+08:52:03  INFO      [emploi_cm] Raw HTML saved -> C:\Users\JA 12\Documents\lvl 400\Second Semester\Data mining ⛏️\cameroon-job-miner-phase1\cameroon-job-miner\data\debug_emploi_cm.html
+08:52:03  INFO      [emploi_cm] No cards on page 1 — stopping.
+08:52:03  INFO      [emploi_cm] Finished. Total scraped: 0
+08:52:03  INFO      [emploi_cm] Scraped 0 | New in DB: 0
+08:58:11  INFO      
+==================================================
+08:58:11  INFO      Starting scraper: emploi_cm
+08:58:11  INFO      ==================================================
+08:58:11  INFO      [emploi_cm] Warming up session on homepage...
+08:58:15  INFO      [emploi_cm] Scraping page 1 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique
+08:58:19  INFO      [emploi_cm] Raw HTML saved -> C:\Users\JA 12\Documents\lvl 400\Second Semester\Data mining ⛏️\cameroon-job-miner-phase1\cameroon-job-miner\data\debug_emploi_cm.html
+08:58:19  INFO      [emploi_cm] No cards on page 1 — stopping.
+08:58:19  INFO      [emploi_cm] Finished. Total scraped: 0
+08:58:19  INFO      [emploi_cm] Scraped 0 | New in DB: 0
+09:04:19  INFO      
+==================================================
+09:04:19  INFO      Starting scraper: emploi_cm
+09:04:19  INFO      ==================================================
+09:04:19  INFO      [emploi_cm] Warming up session on homepage...
+09:04:25  INFO      [emploi_cm] Scraping page 1 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique
+09:04:28  INFO      [emploi_cm] Raw HTML saved -> C:\Users\JA 12\Documents\lvl 400\Second Semester\Data mining ⛏️\cameroon-job-miner-phase1\cameroon-job-miner\data\debug_emploi_cm.html
+09:04:28  INFO      [emploi_cm] No cards on page 1 — stopping.
+09:04:28  INFO      [emploi_cm] Finished. Total scraped: 0
+09:04:28  INFO      [emploi_cm] Scraped 0 | New in DB: 0
+09:11:28  INFO      
+==================================================
+09:11:28  INFO      Starting scraper: emploi_cm
+09:11:28  INFO      ==================================================
+09:11:28  INFO      [emploi_cm] Warming up session on homepage...
+09:11:33  INFO      [emploi_cm] Scraping page 1 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique
+09:11:38  INFO      [emploi_cm] Raw HTML saved -> C:\Users\JA 12\Documents\lvl 400\Second Semester\Data mining ⛏️\cameroon-job-miner-phase1\cameroon-job-miner\data\debug_emploi_cm.html
+09:11:38  INFO      [emploi_cm] No cards on page 1 — stopping.
+09:11:38  INFO      [emploi_cm] Finished. Total scraped: 0
+09:11:38  INFO      [emploi_cm] Scraped 0 | New in DB: 0
+09:21:32  INFO      
+==================================================
+09:21:32  INFO      Starting scraper: emploi_cm
+09:21:32  INFO      ==================================================
+09:21:32  INFO      [emploi_cm] Warming up session on homepage...
+09:21:36  INFO      HTTP Request: GET https://www.emploi.cm "HTTP/1.1 200 OK"
+09:21:36  INFO      [emploi_cm] Scraping page 1 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique
+09:21:41  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique "HTTP/1.1 200 OK"
+09:21:41  INFO      [emploi_cm] Raw HTML saved -> C:\Users\JA 12\Documents\lvl 400\Second Semester\Data mining ⛏️\cameroon-job-miner-phase1\cameroon-job-miner\data\debug_emploi_cm.html
+09:21:41  INFO      [emploi_cm] Page 1: 25 jobs. Running total: 25
+09:21:41  INFO      [emploi_cm] Scraping page 2 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=1
+09:21:45  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=1 "HTTP/1.1 200 OK"
+09:21:45  INFO      [emploi_cm] Page 2: 25 jobs. Running total: 50
+09:21:45  INFO      [emploi_cm] Scraping page 3 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=2
+09:21:49  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=2 "HTTP/1.1 200 OK"
+09:21:50  INFO      [emploi_cm] Page 3: 25 jobs. Running total: 75
+09:21:50  INFO      [emploi_cm] Scraping page 4 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=3
+09:21:54  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=3 "HTTP/1.1 200 OK"
+09:21:54  INFO      [emploi_cm] Page 4: 25 jobs. Running total: 100
+09:21:54  INFO      [emploi_cm] Scraping page 5 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=4
+09:22:00  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=4 "HTTP/1.1 200 OK"
+09:22:00  INFO      [emploi_cm] Page 5: 25 jobs. Running total: 125
+09:22:00  INFO      [emploi_cm] Scraping page 6 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=5
+09:22:04  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=5 "HTTP/1.1 200 OK"
+09:22:04  INFO      [emploi_cm] Page 6: 25 jobs. Running total: 150
+09:22:04  INFO      [emploi_cm] Scraping page 7 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=6
+09:22:11  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=6 "HTTP/1.1 200 OK"
+09:22:11  INFO      [emploi_cm] Page 7: 3 jobs. Running total: 153
+09:22:11  INFO      [emploi_cm] Scraping page 8 -> https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=7
+09:22:15  INFO      HTTP Request: GET https://www.emploi.cm/recherche-jobs-cameroun/informatique?page=7 "HTTP/1.1 200 OK"
+09:22:15  INFO      [emploi_cm] No cards on page 8 — stopping.
+09:22:15  INFO      [emploi_cm] Finished. Total scraped: 153
+09:22:15  INFO      [emploi_cm] Scraped 153 | New in DB: 153
+18:03:13  INFO      
+==================================================
+18:03:13  INFO      Starting scraper: talent_cm
+18:03:13  INFO      ==================================================
+18:03:13  INFO      [talent_cm] Scraping page 1 -> https://cm.talent.com/jobs?k=informatique&l=Cameroon
+18:03:18  INFO      HTTP Request: GET https://cm.talent.com/jobs?k=informatique&l=Cameroon "HTTP/1.1 200 OK"
+18:03:19  INFO      [talent_cm] Page 1: 4 listings found.
+18:03:23  INFO      HTTP Request: GET https://cm.talent.com/view?id=f1bfcb680ec4 "HTTP/1.1 200 OK"
+18:03:27  INFO      HTTP Request: GET https://cm.talent.com/view?id=bfb27c3c5664 "HTTP/1.1 200 OK"
+18:03:32  INFO      HTTP Request: GET https://cm.talent.com/view?id=5706a7e9dbc9 "HTTP/1.1 200 OK"
+18:03:39  INFO      HTTP Request: GET https://cm.talent.com/view?id=613283772991144660 "HTTP/1.1 200 OK"
+18:03:43  INFO      [talent_cm] Running total: 4
+18:03:43  INFO      [talent_cm] Scraping page 2 -> https://cm.talent.com/jobs?k=informatique&l=Cameroon&p=2
+18:03:54  INFO      HTTP Request: GET https://cm.talent.com/jobs?k=informatique&l=Cameroon&p=2 "HTTP/1.1 200 OK"
+18:03:59  INFO      [talent_cm] No listings on page 2 — stopping.
+18:03:59  INFO      [talent_cm] Finished. Total scraped: 4
+18:03:59  INFO      [talent_cm] Scraped 4 | New in DB: 4
